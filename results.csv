@@ -1,0 +1,21 @@
+id,question,expected_answer,expected_intent,fact,response,predicted_intent,svm_score,correct
+D1,What are the library’s opening hours?,Mon–Fri 09:00–18:00.,hours,D1,"The library opens Monday-Friday, 09:00-18:00.",hours,1.005,1
+D2,How many days can I borrow a book for?,14 days.,loan_period,D2,Books may be borrowed for 14 days.,loan_period,0.699,1
+D3,How can I renew a book loan?,Renew through the account unless the book is reserved.,renewal,D3,Loans can be renewed through the user account unless the book is reserved.,renewal,0.721,1
+D4,What do I need to register at the library?,A student ID.,registration,D4,A student ID is required to register.,registration,1.102,1
+D5,Where can I book a group study room?,On the library website.,study_room,D5,Group study rooms are booked through the library website.,study_room,1.047,1
+P1,Could I still visit at 5 pm on Thursday?,"Yes, it closes at 18:00 on Thursday.",hours,Same fact as D1,"Sorry, I don't have that information. Please ask the library staff or check the library website.",out_of_scope,-0.142,0
+P2,How long may I keep a borrowed book?,14 days.,loan_period,Same fact as D2,Books may be borrowed for 14 days.,loan_period,0.916,1
+P3,I haven’t finished reading. How can I keep the book longer?,Renew through the account unless the book is reserved.,renewal,Same fact as D3,"Sorry, I don't have that information. Please ask the library staff or check the library website.",out_of_scope,-0.199,0
+P4,I want to become a library member. Which document should I bring?,A student ID.,registration,Same fact as D4,A student ID is required to register.,registration,0.535,1
+P5,We need a space for teamwork. How do we reserve one?,On the library website.,study_room,Same fact as D5,Group study rooms are booked through the library website.,study_room,0.558,1
+K1,what time does the libary open?,Mon–Fri 09:00–18:00.,hours,Same fact as D1,"The library opens Monday-Friday, 09:00-18:00.",hours,0.500,1
+K2,how many dys can i borrow a book?,14 days.,loan_period,Same fact as D2,Books may be borrowed for 14 days.,loan_period,0.656,1
+K3,how do i renew my bok loan?,Renew through the account unless the book is reserved.,renewal,Same fact as D3,Loans can be renewed through the user account unless the book is reserved.,renewal,0.818,1
+K4,what do i need to regster at the library?,A student ID.,registration,Same fact as D4,A student ID is required to register.,registration,0.667,1
+K5,where can i book a grp study room?,On the library website.,study_room,Same fact as D5,Group study rooms are booked through the library website.,study_room,0.858,1
+N1,Will there be special opening hours this Saturday?,Special opening hours are unknown.,out_of_scope,Not in knowledge base,"The library opens Monday-Friday, 09:00-18:00.",hours,0.170,0
+N2,Are copies of a particular book available right now?,No access to live copy availability.,out_of_scope,Not in knowledge base,"Sorry, I don't have that information. Please ask the library staff or check the library website.",out_of_scope,-0.234,1
+N3,How much is the late-return fine?,The fine amount is not provided.,out_of_scope,Not in knowledge base,"Sorry, I don't have that information. Please ask the library staff or check the library website.",out_of_scope,0.232,1
+N4,What is my library account password?,The password is unknown and cannot be provided.,out_of_scope,Not in knowledge base,"Sorry, I don't have that information. Please ask the library staff or check the library website.",out_of_scope,-0.057,1
+N5,What will the weather be tomorrow?,Outside the library FAQ scope.,out_of_scope,Not in knowledge base,"Sorry, I don't have that information. Please ask the library staff or check the library website.",out_of_scope,-0.429,1
