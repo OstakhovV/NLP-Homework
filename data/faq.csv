@@ -1,0 +1,6 @@
+intent,question,answer,source
+hours,What are the library opening hours?,"The library opens Monday-Friday, 09:00-18:00.",Fictional teaching knowledge base (D1)
+loan_period,How long is the loan period?,Books may be borrowed for 14 days.,Fictional teaching knowledge base (D2)
+renewal,How do I renew a loan?,Loans can be renewed through the user account unless the book is reserved.,Fictional teaching knowledge base (D3)
+registration,What do I need to register?,A student ID is required to register.,Fictional teaching knowledge base (D4)
+study_room,How do I book a group study room?,Group study rooms are booked through the library website.,Fictional teaching knowledge base (D5)

@@ -1,0 +1,98 @@
+intent,text
+hours,When is the library open?
+hours,What time do you close?
+hours,At what time does the library open in the morning?
+hours,Opening times please
+hours,Are you open on Monday?
+hours,Is the library open on Friday afternoon?
+hours,What are your working hours?
+hours,Until when is the library open today?
+hours,Can I come in early in the morning on Tuesday?
+hours,library schedule
+hours,Which days of the week are you open?
+hours,When do the doors open?
+hours,Is it possible to drop by on Wednesday evening?
+hours,closing time of the library
+hours,How late can I stay at the library on weekdays?
+hours,open hours
+loan_period,What is the loan period?
+loan_period,For how long can I borrow a book?
+loan_period,When do I have to return a borrowed book?
+loan_period,How many weeks can I have a book at home?
+loan_period,loan duration
+loan_period,What is the borrowing time limit?
+loan_period,After how many days is a book due?
+loan_period,How long are books lent out?
+loan_period,Tell me the length of a book loan
+loan_period,When is my book due back after I take it out?
+loan_period,How long can a student keep a library book?
+loan_period,return deadline for books
+loan_period,Number of days for borrowing
+loan_period,"If I take a book today, how much time do I have to read it?"
+loan_period,lending period
+renewal,How can I renew my loan?
+renewal,Can I extend the borrowing period?
+renewal,I want to renew a book
+renewal,How do I prolong my loan?
+renewal,Is it possible to extend the due date?
+renewal,renew book
+renewal,"I need more time with this book, what should I do?"
+renewal,Can I hold on to a book for longer than the due date?
+renewal,Where do I extend my loan online?
+renewal,My book is due soon but I still need it
+renewal,loan extension
+renewal,Can a reserved book be renewed?
+renewal,How to postpone the return date?
+renewal,I would like to keep my book for another while
+registration,How do I register at the library?
+registration,What is required to sign up?
+registration,Which documents are needed for registration?
+registration,"I want to join the library, what do I need?"
+registration,How can I get a library card?
+registration,registration requirements
+registration,Do I need an ID to become a reader?
+registration,What should I take with me to enrol?
+registration,How to create a library membership?
+registration,Can I sign up as a new member?
+registration,What papers do I have to show to register?
+registration,becoming a library user
+registration,Is a student card necessary for joining?
+registration,new reader registration
+study_room,How can I book a study room?
+study_room,I want to reserve a room for group work
+study_room,Where do I reserve a group study room?
+study_room,Can our team get a room to study together?
+study_room,study room booking
+study_room,Is there a place where my group can work on a project?
+study_room,How to reserve a meeting space in the library?
+study_room,We need a room for five students
+study_room,Can I reserve a room online?
+study_room,booking a room for group study
+study_room,Where can my classmates and I sit and discuss?
+study_room,reserve study space
+study_room,Do you have rooms for teams?
+study_room,How do I schedule a group room?
+out_of_scope,Do you have a cafeteria?
+out_of_scope,How much does printing cost?
+out_of_scope,Where can I park my car?
+out_of_scope,What is the wifi password for guests?
+out_of_scope,Tell me a joke
+out_of_scope,Who wrote Romeo and Juliet?
+out_of_scope,What is the capital of France?
+out_of_scope,Can you recommend a good novel?
+out_of_scope,How do I cook rice?
+out_of_scope,What is the exam timetable?
+out_of_scope,Is there a vending machine?
+out_of_scope,How much is the tuition fee?
+out_of_scope,Who is the director of the library?
+out_of_scope,Can I bring my dog?
+out_of_scope,Do you sell used books?
+out_of_scope,What time is the next bus?
+out_of_scope,Help me solve this math problem
+out_of_scope,Where is the nearest pharmacy?
+out_of_scope,Can you order a pizza for me?
+out_of_scope,What is your name?
+out_of_scope,Do you lend laptops?
+out_of_scope,How much money do I have to pay?
+out_of_scope,Is the football match on tonight?
+out_of_scope,Can you tell me my grades?
